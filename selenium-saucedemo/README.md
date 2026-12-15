@@ -35,13 +35,14 @@ selenium-saucedemo/
 ```
 
 ## How to run
-Needs Python 3.9+ and Google Chrome.
+Needs Python 3.9+ and Microsoft Edge (or Google Chrome).
 
 ```bash
 pip install -r requirements.txt
 pytest                       # runs all tests with the browser visible
 HEADLESS=true pytest         # runs without opening a browser window (Mac/Linux)
 set HEADLESS=true && pytest  # same, on Windows Command Prompt
+BROWSER=chrome pytest        # run in Google Chrome instead of Edge
 ```
 
 Open `reports/report.html` to see the results.

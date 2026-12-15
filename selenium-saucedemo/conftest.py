@@ -12,8 +12,11 @@ VALID_PASSWORD = "secret_sauce"
 
 @pytest.fixture
 def driver():
-    options = webdriver.ChromeOptions()
-    # Stop Chrome's "change your password" popup from blocking the tests
+    # Microsoft Edge by default; run with BROWSER=chrome to use Google Chrome
+    browser = os.getenv("BROWSER", "edge").lower()
+    options = webdriver.ChromeOptions() if browser == "chrome" else webdriver.EdgeOptions()
+
+    # Stop the browser's "change your password" popup from blocking the tests
     options.add_experimental_option(
         "prefs",
         {"credentials_enable_service": False, "profile.password_manager_enabled": False,
@@ -23,8 +26,8 @@ def driver():
     if os.getenv("HEADLESS", "false").lower() == "true":
         options.add_argument("--headless=new")
 
-    # Selenium 4.6+ downloads the right ChromeDriver automatically
-    driver = webdriver.Chrome(options=options)
+    # Selenium 4.6+ downloads the right browser driver automatically
+    driver = webdriver.Chrome(options=options) if browser == "chrome" else webdriver.Edge(options=options)
     yield driver
     driver.quit()
 
