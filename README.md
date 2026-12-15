@@ -16,4 +16,4 @@ This repository shows how I test web applications, using public practice sites b
 - **ReqRes** – https://reqres.in (demo REST API)
 
 ## Contact
-Upwork: *[your Upwork profile link]*
+Upwork: https://www.upwork.com/freelancers/~014f23cfdaa074cf1a
