@@ -14,7 +14,7 @@ This repository shows how I test web applications, using public practice sites b
 ## Applications under test
 - **Swag Labs** – https://www.saucedemo.com (demo e-commerce site)
 - **ReqRes** – https://reqres.in (demo REST API)
-- - **BlazeDemo** – https://blazedemo.com (demo flight booking site for load testing)
+- **BlazeDemo** – https://blazedemo.com (demo flight booking site for load testing)
 
 ## Contact
 Upwork: https://www.upwork.com/freelancers/~014f23cfdaa074cf1a
